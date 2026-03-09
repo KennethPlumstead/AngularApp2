@@ -1,0 +1,40 @@
+.task-tracker-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input-row input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.task-input-row button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
